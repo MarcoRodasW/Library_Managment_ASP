@@ -8,7 +8,7 @@
       "applicationUrl": "http://localhost:5124",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development",
-        "SKIP_DB_INIT": "true"
+        "SKIP_DB_INIT": "false"
       }
     },
     "https": {

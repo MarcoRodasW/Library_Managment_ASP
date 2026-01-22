@@ -31,20 +31,20 @@ namespace library_managment.Migrations
 
                     b.Property<string>("Author")
                         .IsRequired()
-                        .HasMaxLength(10)
-                        .HasColumnType("nvarchar(10)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.Property<string>("Description")
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Title")
                         .IsRequired()
-                        .HasMaxLength(20)
-                        .HasColumnType("nvarchar(20)");
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
 
                     b.HasKey("Id");
 
-                    b.ToTable("Books", (string)null);
+                    b.ToTable("Books");
                 });
 
             modelBuilder.Entity("Client", b =>
@@ -69,7 +69,7 @@ namespace library_managment.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Clients", (string)null);
+                    b.ToTable("Clients");
                 });
 
             modelBuilder.Entity("Loan", b =>
@@ -99,7 +99,7 @@ namespace library_managment.Migrations
 
                     b.HasIndex("ClientId");
 
-                    b.ToTable("Loans", (string)null);
+                    b.ToTable("Loans");
                 });
 
             modelBuilder.Entity("LoanDetails", b =>
@@ -122,7 +122,7 @@ namespace library_managment.Migrations
 
                     b.HasIndex("LoanId");
 
-                    b.ToTable("LoanDetails", (string)null);
+                    b.ToTable("LoanDetails");
                 });
 
             modelBuilder.Entity("Payment", b =>
@@ -149,7 +149,7 @@ namespace library_managment.Migrations
 
                     b.HasIndex("LoanId");
 
-                    b.ToTable("Payments", (string)null);
+                    b.ToTable("Payments");
                 });
 
             modelBuilder.Entity("Loan", b =>

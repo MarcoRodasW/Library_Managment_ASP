@@ -6,10 +6,10 @@ public class Book
     [Key]
     public int Id { get; set; }
     [Required]
-    [MaxLength(20)]
+    [MaxLength(200)]
     public string Title { get; set; } = string.Empty;
     [Required]
-    [MaxLength(10)]
+    [MaxLength(100)]
     public string Author { get; set; } = string.Empty;
     public string? Description { get; set; }
     
